@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "*"
+
+license = "MIT"
+
+[[mods]]
+modId = "creativehud"
+version = "1.0.0"
+displayName = "Creative HUD"
+description = '''Always shows full hearts and hunger in creative mode.'''
+
+[[dependencies.creativehud]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "CLIENT"
+
+[[dependencies.creativehud]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1]"
+    ordering = "NONE"
+    side = "CLIENT"
