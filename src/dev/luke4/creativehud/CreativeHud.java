@@ -69,7 +69,7 @@ public class CreativeHud {
             Font font = mc.font;
             int textX = (width - font.width(text)) / 2 + 1;
             int textY = height - 35;
-            graphics.drawString(font, text, textX, textY, 0xFFFFFF, true);
+            graphics.drawString(font, text, textX, textY, 0x80FF20, false);
         }
     }
 }
